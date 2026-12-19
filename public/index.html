@@ -130,7 +130,7 @@ button.primaryBtn{background:linear-gradient(135deg,#facc15,#eab308);color:#0f17
 </div>
 <script src="/socket.io/socket.io.js"></script>
 <script type="module">
-import * as THREE from 'https://unpkg.com';
+import * as THREE from 'https://unpkg.com/three@0.160.0/build/three.module.js';
 const socket = window.io();
 let mySocketId = null, currentRoom = null, isRoomHost = false, onlineStarted = false, myName = 'Jogador';
 const remotePlayers = new Map();
