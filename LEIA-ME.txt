@@ -1,0 +1,33 @@
+# Mini Royale Online — salas privadas
+
+## O que este pacote faz
+- Cria salas privadas com código de 6 caracteres.
+- Permite até 8 jogadores por sala.
+- Sincroniza posição e rotação dos jogadores.
+- Envia eventos de tiro e dano entre jogadores.
+- Mantém o jogo 3D original como base.
+
+## Importante
+O jogo ainda NÃO está publicado na internet. Este pacote contém o site e o servidor. Para seus amigos entrarem de qualquer lugar, é necessário hospedar o projeto em um serviço Node.js (por exemplo, Render ou Railway). Não basta enviar o arquivo HTML.
+
+## Testar no computador
+1. Instale Node.js 20 ou superior.
+2. Abra um terminal dentro desta pasta.
+3. Execute: `npm install`
+4. Execute: `npm start`
+5. Abra `http://localhost:3000`.
+
+## Publicar para jogar com amigos
+1. Envie esta pasta para um repositório GitHub.
+2. Crie um serviço Web Service no Render (ou serviço Node no Railway).
+3. Conecte o repositório.
+4. Build command: `npm install`
+5. Start command: `npm start`
+6. Depois do deploy, abra a URL HTTPS gerada. Compartilhe a mesma URL com seus amigos.
+7. Um jogador cria sala e compartilha o código; os outros entram com esse código.
+
+## Limitações desta primeira versão online
+- O servidor sincroniza avatares, posição e tiros/dano básicos.
+- Cenário, bots e loot ainda são simulados localmente em cada aparelho.
+- Não há conta, matchmaking público, voz, persistência ou anti-cheat.
+- Se o anfitrião sair, a sala continua e outro jogador vira anfitrião.
